@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    width: 100%;
+    min-height: 50px;
+    text-align: center;
+    padding: 10px;
+    background-color: orangered;
+}
+
+.title {
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 100;
+    color: #d9ff00;
+    font-size: clamp(1.2rem, 5vw, 2rem);
+}
+
+.title:hover {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-weight: 200;
+    cursor: pointer;
+}
+
+main {
+    width: 90vw;
+    max-width: 500px;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    border: 8px solid orange;
+    border-radius: 8px;
+    margin: 30px auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    gap: 5px;
+    background-color: orange;
+}
+
+.cell {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: clamp(30px, 10vw, 60px);
+    font-family: Arial, sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cell:hover {
+    background-color: #fff5e6;
+}
+
+footer {
+    width: 100%;
+    min-height: 90px;
+    padding: 20px;
+    margin-top: 40px;
+    background-color: yellow;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.text {
+    text-align: justify;
+    max-width: 95%;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 480px) {
+    main {
+        margin: 15px auto;
+        border-width: 4px;
+    }
+    footer {
+        margin-top: 20px;
+    }
+}
